@@ -2,6 +2,7 @@ package com.ElOuedUniv.maktaba.data.repository
 
 import com.ElOuedUniv.maktaba.data.model.Book
 
+<<<<<<< HEAD
 /**
  * Repository for managing book data
  * This follows the Repository pattern to abstract data sources
@@ -64,4 +65,12 @@ class BookRepository {
     fun getBookByIsbn(isbn: String): Book? {
         return booksList.find { it.isbn == isbn }
     }
+=======
+interface BookRepository {
+    
+    fun getAllBooks(): List<Book>
+    
+    fun getBookByIsbn(isbn: String): Book?
+>>>>>>> tp2-alaeddineboudebia-G3
 }
+
